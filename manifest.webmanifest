@@ -1,0 +1,38 @@
+{
+  "name": "Minigames Retrô",
+  "short_name": "Minigames Retrô",
+  "description": "Treze minigames retrô em uma central só: Blocos, Snake, Corrida, Asteroides, Invasores, Sapo Saltador, Criador de Música, Truco, Copas, Labirinto, Trivia Maluca, Pinball e Patrulha do Rio. Modo normal anos 80 e modo retrô LCD. Funciona offline.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a0b2e",
+  "theme_color": "#1a0b2e",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "dir": "ltr"
+}
